@@ -12,14 +12,15 @@
 
 <img width="1827" height="1366" alt="prac5" src="https://github.com/user-attachments/assets/0ddd0d95-a483-4d4d-92a1-4345d61554a6" />
 
-# Объект к Практике 6
-
-![Uploading image.png…]()
-
 # Объект к Практике 12
 
 https://github.com/TimurBalt/balt-TRPO/blob/main/buldframe.PNG
 
+# Объект к Практике 17
+
+<img width="305" height="294" alt="image" src="https://github.com/user-attachments/assets/41c8a25d-7fc1-43cb-8c88-0891aa9dcfdd" />
+
 # Hyperlinks
 
 1. [OpenScad Model holder for double akkum battery 18650 ]  (https://www.thingiverse.com/thing:456900) on site thingverse
+![Uploading image.png…]()
