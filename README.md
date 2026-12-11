@@ -14,7 +14,7 @@
 
 # Объект к Практике 12
 
-https://github.com/TimurBalt/balt-TRPO/blob/main/buldframe.PNG
+<img width="619" height="453" alt="image" src="https://github.com/user-attachments/assets/e7aed35d-ff3a-420a-b460-3418d90269d0" />
 
 # Объект к Практике 17
 
